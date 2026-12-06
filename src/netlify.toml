@@ -1,5 +1,5 @@
 [[redirects]]
   from = "/*"
-  to = "https://aayushgandhi.com/:splat"
+  to = "https://www.aayush-gandhi.com/:splat"
   status = 301
   force = true
